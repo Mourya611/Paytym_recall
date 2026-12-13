@@ -1,0 +1,29 @@
+# Dependencies & Build Artifacts
+node_modules/
+**/node_modules/
+frontend/dist/
+dist/
+*.tsbuildinfo
+
+# Python Caches & Virtualenvs
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+**/.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment & Local Secrets
+.env
+.env.*
+!.env.example
+
+# OS / Editor / Logs
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
