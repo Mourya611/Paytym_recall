@@ -1,6 +1,6 @@
 # Team submission · Are the 12 buses booked?
 
-**Track:** Renewal · **Stack:** Python 3.13.0 (Python 3.9+ compatible, standard library only)
+**Member:** Yarla Mourya · **Track:** Renewal · **Stack:** Python 3.13.0 (Python 3.9+ compatible, standard library only)
 
 ## How to reproduce the result
 
