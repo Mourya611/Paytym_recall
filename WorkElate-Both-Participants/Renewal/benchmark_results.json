@@ -1,0 +1,60 @@
+{
+  "machine": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.0",
+  "cpu_count": 8,
+  "memory_method": "Windows GetProcessMemoryInfo PeakWorkingSetSize (OS peak RSS)",
+  "runs": [
+    {
+      "size": "1000",
+      "approach": "Baseline",
+      "seconds": 0.2512005000025965,
+      "peak_mib": 22.8515625,
+      "update_s": null,
+      "full_reload_s": 0.14047349999964354,
+      "total_records": 2131,
+      "recomputed": 6,
+      "cache_hits": 115,
+      "points": "20.00/20 (PASS)",
+      "upd_str": "n/a (full scan)"
+    },
+    {
+      "size": "1000",
+      "approach": "Entry",
+      "seconds": 0.2721533999974781,
+      "peak_mib": 24.48828125,
+      "update_s": 0.0018898000016633887,
+      "full_reload_s": 0.14047349999964354,
+      "total_records": 2131,
+      "recomputed": 6,
+      "cache_hits": 115,
+      "points": "20.00/20 (PASS)",
+      "upd_str": "1.89 ms (vs 140.47 ms full reload)"
+    },
+    {
+      "size": "10000",
+      "approach": "Baseline",
+      "seconds": 7.956872700000531,
+      "peak_mib": 41.1328125,
+      "update_s": null,
+      "full_reload_s": 0.9870774000009988,
+      "total_records": 21293,
+      "recomputed": 6,
+      "cache_hits": 1195,
+      "points": "20.00/20 (PASS)",
+      "upd_str": "n/a (full scan)"
+    },
+    {
+      "size": "10000",
+      "approach": "Entry",
+      "seconds": 1.443538700001227,
+      "peak_mib": 57.625,
+      "update_s": 0.002050700000836514,
+      "full_reload_s": 0.9870774000009988,
+      "total_records": 21293,
+      "recomputed": 6,
+      "cache_hits": 1195,
+      "points": "20.00/20 (PASS)",
+      "upd_str": "2.05 ms (vs 987.08 ms full reload)"
+    }
+  ]
+}
