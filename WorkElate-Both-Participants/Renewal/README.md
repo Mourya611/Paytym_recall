@@ -1,6 +1,8 @@
 # Team submission · Are the 12 buses booked?
 
-**Member:** Yarla Mourya · **Track:** Renewal · **Stack:** Python 3.13.0 (Python 3.9+ compatible, standard library only)
+**Member:** Yarla Mourya · **Solved Problem:** Recall (`Renewal` Track — *"Are the 12 buses booked?"*) · **Stack:** Python 3.13.0 (Python 3.9+ compatible, standard library only)
+
+- **Solution Path:** `WorkElate-Both-Participants/Renewal/` ([`run.py`](run.py), [`renewal/`](renewal/), [`backend/`](backend/), [`frontend/`](frontend/), [`SUBMISSION.md`](SUBMISSION.md))
 
 ## How to reproduce the result
 

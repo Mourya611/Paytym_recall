@@ -1,6 +1,13 @@
 # Team submission · Are the 12 buses booked?
 
-**Member:** Yarla Mourya · **Track:** Renewal · **Stack:** Python 3.13.0 (Python 3.9+ compatible, standard library only)
+**Member:** Yarla Mourya · **Solved Problem:** Recall (`Renewal` Track — *"Are the 12 buses booked?"*) · **Stack:** Python 3.13.0 (Python 3.9+ compatible, standard library only)
+
+- **Solution Folder Path:** [`WorkElate-Both-Participants/Renewal/`](WorkElate-Both-Participants/Renewal/)
+- **Key Implementation Paths:**
+  - Core Engine & CLI: [`WorkElate-Both-Participants/Renewal/run.py`](WorkElate-Both-Participants/Renewal/run.py) & [`WorkElate-Both-Participants/Renewal/renewal/`](WorkElate-Both-Participants/Renewal/renewal/)
+  - FastAPI & AI Assistant Backend: [`WorkElate-Both-Participants/Renewal/backend/`](WorkElate-Both-Participants/Renewal/backend/)
+  - React & TypeScript UI: [`WorkElate-Both-Participants/Renewal/frontend/`](WorkElate-Both-Participants/Renewal/frontend/)
+  - Official Submission Notes: [`WorkElate-Both-Participants/Renewal/SUBMISSION.md`](WorkElate-Both-Participants/Renewal/SUBMISSION.md)
 
 ## How to reproduce the result
 
